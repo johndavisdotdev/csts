@@ -1,0 +1,20 @@
+<Solution>
+  <Configurations>
+    <ProjectType Extension=".goproj" Name="Golang Project" TypeId="FAE04EC0-301F-11D3-BF4B-00C04F79EFBC" />
+    <ProjectType Extension=".msbuildproj" Name="MSBuild Project" TypeId="0006623B-F06F-43F5-9905-51A63732DB28" />
+  </Configurations>
+  <Folder Name="/lang/">
+    <Project Path="lang/CsTs.Lang.Ast/CsTs.Lang.Ast.csproj" Type="Golang Project" />
+    <Project Path="lang/CsTs.Lang.Parser/CsTs.Lang.Parser.fsproj" />
+    <Project Path="lang/CsTs.Lang/CsTs.Lang.csproj" Type="Golang Project" />
+  </Folder>
+  <Folder Name="/references/TypeScript.Net/" />
+  <Folder Name="/references/">
+    <Project Path="references/tsgo/tsgo.goproj" />
+    <Project Path="references/tsog/tsog.msbuildproj" />
+  </Folder>
+  <Folder Name="/types/">
+    <Project Path="types/CsTs.Checker/CsTs.Checker.csproj" Type="Golang Project" />
+    <Project Path="types/CsTs.Types/CsTs.Types.csproj" Type="Golang Project" />
+  </Folder>
+</Solution>
